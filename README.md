@@ -486,7 +486,7 @@ Kisan Madadgar is a university prototype. Its documents are sample guidance, not
 
 Built for *Introduction to Applied AI* (BS 8th Semester, Department of Electronics) under Dr. Faiz Ahmad. Uses `pypdf`, `sentence-transformers` (`paraphrase-multilingual-MiniLM-L12-v2`), `chromadb`, `numpy`, `pandas` and the Google Gemini API.
 
-# Kisan Madadgar: An AI Helper for Small Wheat Farmers
+#  week 11 _Kisan Madadgar: An AI Helper for Small Wheat Farmers
 
 > An assistant that **answers from documents** (Week 10) and now **acts through tools** (Week 11), with every action that has a side effect gated by human confirmation.
 
